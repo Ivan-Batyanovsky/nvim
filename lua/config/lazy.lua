@@ -14,12 +14,6 @@ if not (vim.uv or vim.loop).fs_stat(lazypath) then
 end
 vim.opt.rtp:prepend(lazypath)
 
--- Make sure to setup `mapleader` and `maplocalleader` before
--- loading lazy.nvim so that mappings are correct.
--- This is also a good place to setup other settings (vim.opt)
-vim.g.mapleader = " "
-vim.g.maplocalleader = "\\"
-
 require("lazy").setup({
     spec = {
         -- add LazyVim and import its plugins
@@ -39,7 +33,7 @@ require("lazy").setup({
     install = { colorscheme = { "tokyonight", "habamax" } },
     checker = {
         enabled = true, -- check for plugin updates periodically
-        notify = false, -- notify on update
+        notify = true, -- notify on update
     }, -- automatically check for plugin updates
     performance = {
         rtp = {

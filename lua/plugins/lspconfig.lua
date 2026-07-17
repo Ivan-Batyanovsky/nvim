@@ -1,0 +1,61 @@
+return {
+    -- var 1
+    -- {
+    --     "mason-org/mason.nvim",
+    --     opts = {},
+    -- },
+    -- {
+    --     "mason-org/mason-lspconfig.nvim",
+    --     opts = {},
+    --     dependencies = {
+    --         { "mason-org/mason.nvim", opts = {} },
+    --         "neovim/nvim-lspconfig",
+    --     },
+    -- },
+    -- {
+    --     "https://github.com/neovim/nvim-lspconfig",
+    --     config = function(_, opts)
+    --         local lspconfig = require("lspconfig")
+    --         for server, config in pairs(opts.servers) do
+    --             config.capabilities = require("blink.cmp").get_lsp_capabilities(config.capabilities)
+    --             lspconfig[server].setup(config)
+    --         end
+    --     end,
+    --     dependencies = {
+    --         "saghen/blink.nvim",
+    --     },
+    -- },
+    -- {
+    --     "WhoIsSethDaniel/mason-tool-installer.nvim",
+    --     opts = {
+    --         ensure_installed = {
+    --             "lua_ls",
+    --             { "bash-language-server", auto_update = true },
+    --             { "clangd", version = "17.0.3" },
+    --         },
+    --     },
+    -- },
+
+    -- var 2(old)
+    -- {
+    --     "neovim/nvim-lspconfig",
+    --     ---@class PluginLspOpts
+    --     opts = {
+    --         ---@type lspconfig.options
+    --         servers = {
+    --             clangd = {
+    --                 cmd = {
+    --                     "clangd-17",
+    --                     "--background-index",
+    --                     "--clang-tidy",
+    --                     "--fallback-style={BasedOnStyle: Google, IndentWidth: 4, ColumnLimit: 160}",
+    --                     "--pch-storage=memory",
+    --                     "--completion-style=detailed",
+    --                     "--inlay-hints",
+    --                     "-j=2",
+    --                 },
+    --             },
+    --         },
+    --     },
+    -- },
+}
