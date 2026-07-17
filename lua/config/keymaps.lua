@@ -15,8 +15,6 @@ vim.g.maplocalleader = "\\"
 map("n", "<C-s>", ":w<CR>", { noremap = true })
 
 map("n", "<leader>cl", "<cmd>LspInfo<cr>", { desc = "Lsp Info" })
-map("n", "gd", vim.lsp.buf.definition, { desc = "Goto Definition" })
-map("n", "gD", vim.lsp.buf.declaration, { desc = "Goto Declaration" })
 map("n", "<leader>sr", vim.lsp.buf.references, { desc = "References", nowait = true })
 map("n", "<leader>si", vim.lsp.buf.implementation, { desc = "Goto Implementation" })
 map("n", "<leader>st", vim.lsp.buf.type_definition, { desc = "Goto T[y]pe Definition" })
@@ -36,3 +34,4 @@ map("n", "<leader>uX", "<cmd>%!xxd -r<CR>", { desc = "hexdump view off" })
 
 -- reminder
 -- { "<leader>sk", "<cmd>FzfLua keymaps<cr>", desc = "Key Maps" }
+-- { '<leader>s"', function() Snacks.picker.registers() end, desc = "Registers" }
